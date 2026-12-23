@@ -14,45 +14,45 @@
       "excerpt": "Goes into the ESP-01 WiFi module, not into the RP2350.",
       "summary": "Goes into the ESP-01 WiFi module, not into the RP2350. It gives Manul and other firmware access to the network.",
       "highlights": [
-        "WiFi, TCP, TLS and UDP sockets over a UART.",
-        "AT command set for the host MCU.",
-        "Flash it to the ESP-01 in a FRANK board’s socket."
+        "Up to four connections at once: TCP, TLS or UDP.",
+        "Finds networks and reconnects by itself.",
+        "Controlled with AT commands over a serial line."
       ]
     },
     "ru": {
       "excerpt": "Прошивается в WiFi-модуль ESP-01, а не в RP2350.",
       "summary": "Прошивается в WiFi-модуль ESP-01, а не в RP2350. Даёт выход в сеть «Манулу» и другим прошивкам.",
       "highlights": [
-        "WiFi и сокеты TCP, TLS и UDP через UART.",
-        "Набор AT-команд для хост-микроконтроллера.",
-        "Прошивается в ESP-01 в гнезде платы FRANK."
+        "До четырёх соединений сразу: TCP, TLS или UDP.",
+        "Находит сети и сама переподключается.",
+        "Управляется AT-командами по последовательному порту."
       ]
     },
     "uk": {
       "excerpt": "Прошивається в WiFi-модуль ESP-01, а не в RP2350.",
       "summary": "Прошивається в WiFi-модуль ESP-01, а не в RP2350. Дає вихід у мережу «Манулу» та іншим прошивкам.",
       "highlights": [
-        "WiFi і сокети TCP, TLS та UDP через UART.",
-        "Набір AT-команд для хост-мікроконтролера.",
-        "Прошивається в ESP-01 у гнізді плати FRANK."
+        "До чотирьох з’єднань одразу: TCP, TLS або UDP.",
+        "Знаходить мережі й сама перепід’єднується.",
+        "Керується AT-командами через послідовний порт."
       ]
     },
     "be": {
       "excerpt": "Прашываецца ў WiFi-модуль ESP-01, а не ў RP2350.",
       "summary": "Прашываецца ў WiFi-модуль ESP-01, а не ў RP2350. Дае выхад у сетку «Манулу» і іншым прашыўкам.",
       "highlights": [
-        "WiFi і сокеты TCP, TLS і UDP праз UART.",
-        "Набор AT-каманд для хост-мікракантролера.",
-        "Прашываецца ў ESP-01 у гняздзе платы FRANK."
+        "Да чатырох злучэнняў адразу: TCP, TLS або UDP.",
+        "Знаходзіць сеткі і сама перападключаецца.",
+        "Кіруецца AT-камандамі праз паслядоўны порт."
       ]
     },
     "de": {
       "excerpt": "Kommt in das WLAN-Modul ESP-01, nicht in den RP2350.",
       "summary": "Kommt in das WLAN-Modul ESP-01, nicht in den RP2350. Bringt Manul und andere Firmware ins Netz.",
       "highlights": [
-        "WLAN und TCP-, TLS- und UDP-Sockets über UART.",
-        "AT-Befehlssatz für den Host-Mikrocontroller.",
-        "Wird auf das ESP-01 im Sockel einer FRANK-Platine geflasht."
+        "Bis zu vier Verbindungen zugleich: TCP, TLS oder UDP.",
+        "Findet Netze und verbindet sich von selbst neu.",
+        "Wird mit AT-Befehlen über die serielle Leitung gesteuert."
       ]
     }
   },
